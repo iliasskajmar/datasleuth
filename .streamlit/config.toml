@@ -1,0 +1,6 @@
+# Uploaded data stays on this computer.
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
